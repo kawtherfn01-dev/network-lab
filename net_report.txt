@@ -1,0 +1,6 @@
+google.com PING OK
+google.com DNS OK 142.251.39.206
+amazon.com PING FAILED
+amazon.com DNS OK 98.87.170.74
+openai.com PING OK
+openai.com DNS OK 172.64.154.211

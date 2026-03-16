@@ -1,0 +1,4 @@
+ ip chek : ok 
+ Gatway check : OK 
+DNS check : OK 
+Internet chek : OK 

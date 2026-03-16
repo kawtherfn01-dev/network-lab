@@ -1,0 +1,4 @@
+
+Domains tested: 3
+Reachable: 3
+Not reachable: 0

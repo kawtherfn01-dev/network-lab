@@ -1,0 +1,4 @@
+Release Note
+Domains tested: 3
+Reachable: 2
+Not reachable: 1

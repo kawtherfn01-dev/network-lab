@@ -1,0 +1,3 @@
+google.com OK
+amazon.com OK
+openai.com OK

@@ -1,0 +1,4 @@
+Network Diagnose Release Note
+Tests executed: 5
+Success: 5
+Failed: 0
